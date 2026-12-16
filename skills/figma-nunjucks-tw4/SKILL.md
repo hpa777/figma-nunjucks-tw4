@@ -2,7 +2,7 @@
 name: figma-nunjucks-tw4
 description: Верстка из Figma MCP в Nunjucks (.njk/.html) на Tailwind CSS v4 (Vite + vite-plugin-nunjucks). Используй, когда дают ссылку/node-id Figma или просят сверстать экран, секцию, компонент или перенести токены в @theme.
 license: MIT
-compatibility: Требуется Figma MCP (figma_get_figma_data, figma_download_figma_images); Playwright MCP опционален. Проект: Vite + vite-plugin-nunjucks + Tailwind CSS v4.
+compatibility: "Требуется Figma MCP (figma_get_figma_data, figma_download_figma_images); Playwright MCP опционален. Проект: Vite + vite-plugin-nunjucks + Tailwind CSS v4."
 ---
 
 # Figma MCP → Nunjucks + Tailwind CSS v4
